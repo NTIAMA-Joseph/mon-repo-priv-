@@ -1,0 +1,7 @@
+# Robots.txt pour indiquer aux moteurs de recherche que le site peut être exploré.
+# Ce fichier aide Google à trouver le sitemap.
+User-agent: *
+Allow: /
+
+# Emplacement du sitemap XML
+Sitemap: https://ntjoseph.vercel.app/sitemap.xml
